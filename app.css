@@ -1,0 +1,29 @@
+.fav-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 0.75rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: 0.2s ease;
+}
+
+.fav-btn:hover {
+  opacity: 0.8;
+}
+
+.fav-btn--saved {
+  color: crimson;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.empty-state a {
+  display: inline-block;
+  margin-top: 1rem;
+}
